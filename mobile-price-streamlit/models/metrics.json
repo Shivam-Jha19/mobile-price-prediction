@@ -1,0 +1,29 @@
+{
+  "best_model": "GradientBoosting",
+  "candidates": {
+    "Ridge": {
+      "cv_r2": 0.296,
+      "cv_mae": 11614.0
+    },
+    "RandomForest": {
+      "cv_r2": 0.5278,
+      "cv_mae": 8903.0
+    },
+    "GradientBoosting": {
+      "cv_r2": 0.5655,
+      "cv_mae": 8883.0
+    }
+  },
+  "holdout_r2": 0.8242,
+  "train_rows": 204,
+  "band_log": 0.2933,
+  "feature_importance": {
+    "RAM": 0.4552,
+    "ROM": 0.0875,
+    "Mobile_Size": 0.1321,
+    "Primary_Cam": 0.0699,
+    "Selfi_Cam": 0.1502,
+    "Battery_Power": 0.105
+  },
+  "catalog_cv_note": "Catalog (xlsx) specs vs price: 5-fold CV R2 < 0, so it is used for brand statistics only."
+}
